@@ -30,4 +30,9 @@
 7. Identifique os principais critérios de qualidade para o produto;<br>
    Planejamos montar um site leve e com bastante acessibilidade, pois o público-alvo dele 
    poderá ser de todas as faixas etárias.
+
+Diagrama de caso de uso:
+
+![image](https://user-images.githubusercontent.com/111454984/187797070-3fd865b4-ff1e-4401-829d-7af18f83bfc5.png)
+
    
