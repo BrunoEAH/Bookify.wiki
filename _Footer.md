@@ -35,4 +35,24 @@ Diagrama de caso de uso:
 
 ![image](https://user-images.githubusercontent.com/111454984/187797070-3fd865b4-ff1e-4401-829d-7af18f83bfc5.png)
 
+
+
+Especificação de caso de uso:;<br>
+![image](https://user-images.githubusercontent.com/111454984/190229321-998c4482-128b-46d0-80e8-e19341bbd968.png)
+![image](https://user-images.githubusercontent.com/111454984/190229351-9a5d496f-d36b-4a60-b618-15c938331107.png)
+![image](https://user-images.githubusercontent.com/111454984/190229381-d1953324-1a23-4c2f-8e94-74660d2c7e60.png)
+![image](https://user-images.githubusercontent.com/111454984/190229400-a5b8c6a2-2816-455a-a969-1620ca4bb82b.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
    
