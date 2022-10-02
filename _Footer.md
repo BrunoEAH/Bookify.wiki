@@ -51,6 +51,15 @@ Especificação de caso de uso:<br>
 
 
 
+Diagrama de classe de análise:<br>
+
+
+Uma biblioteca empresta 1 ou mais livros para um usuário, mas o usuário só pode pegar emprestado de uma biblioteca por pedido de empréstimo. Se não há livros emprestados não ocorre o empréstimo. Um usuário pode pegar emprestado de outro usuário.
+
+
+
+
+![índice](https://user-images.githubusercontent.com/111454984/193462472-b3b4a422-f8a3-41c3-9971-ec901df009a4.jpg)
 
 
 
