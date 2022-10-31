@@ -64,6 +64,8 @@ Uma biblioteca empresta 1 ou mais livros para um usuário, mas o usuário só po
 
 
 TG4:
+O Cliente requisita um livro para o atendente, que então verificará a disponibilidade desse livro no sistema. O sistema atualiza o status e entao retorna o resultado da busca para o atendente que então informara ao cliente e permitirá o empréstimo.
+
 ![image](https://user-images.githubusercontent.com/83303272/199125259-29600ab5-e280-4d0d-962c-e2adcdf405dc.png)
 
 
