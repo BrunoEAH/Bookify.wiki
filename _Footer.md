@@ -70,6 +70,11 @@ O Cliente requisita um livro para o atendente, que então verificará a disponib
 
 
 
+O funcionário verifica uma informação sobre o livro no sistema, o qual analisa se o livro existe e a situação dele,ou seja, se ele está disponível ou está com alguma pessoa, e depois retorna a situação do livro para o funcionário.
+
+![índice](https://user-images.githubusercontent.com/111454984/199131520-89d13e27-618b-47a5-ba8e-df7fe357779a.jpg)
+
+
 
 
 
