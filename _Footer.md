@@ -80,6 +80,10 @@ TG5:
 
 Diagrama de Classe do Projeto:
 
+![image](https://user-images.githubusercontent.com/111454984/203783767-53c31cb7-7968-48f5-9354-69cd331ed7c3.png)
+
+
+TG6:
 
 Diagrama de Sequência detalhado:
 
