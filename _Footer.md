@@ -86,6 +86,10 @@ Diagrama de Classe do Projeto:
 TG6:
 
 Diagrama de Sequência detalhado:
+Baseado em um caso de uso de um usuário que é uma biblioteca, ou seja o ator é uma biblioteca.
+
+![image](https://user-images.githubusercontent.com/111454984/203852317-805ece07-966d-4150-9d47-eefe49c34eae.png)
+
 
 
 
