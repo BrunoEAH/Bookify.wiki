@@ -64,15 +64,20 @@ Uma biblioteca empresta 1 ou mais livros para um usuário, mas o usuário só po
 
 
 TG4:
-O Cliente requisita um livro para o atendente, que então verificará a disponibilidade desse livro no sistema. O sistema atualiza o status e entao retorna o resultado da busca para o atendente que então informara ao cliente e permitirá o empréstimo.
 
-![image](https://user-images.githubusercontent.com/83303272/199125259-29600ab5-e280-4d0d-962c-e2adcdf405dc.png)
+Baseado no caso de uso: O Cliente requisita um livro para o atendente, que então verificará a disponibilidade desse livro no sistema. A biblioteca atualiza o status e então retorna o resultado da busca para o atendente que então informara ao cliente e permitirá o empréstimo.
+
+![image](https://user-images.githubusercontent.com/111454984/203783027-2f7535e1-94d8-4458-944e-334093f5afea.png)
 
 
 
-O funcionário verifica uma informação sobre o livro no sistema, o qual analisa se o livro existe e a situação dele,ou seja, se ele está disponível ou está com alguma pessoa, e depois retorna a situação do livro para o funcionário.
 
-![índice](https://user-images.githubusercontent.com/111454984/199131520-89d13e27-618b-47a5-ba8e-df7fe357779a.jpg)
+Baseado no caso de uso: O cliente devolve o livro para a biblioteca, a qual atualiza a o status do livro e retorna uma mensagem de zerar a pendência que o usuário possuía.
+
+![image](https://user-images.githubusercontent.com/111454984/203782926-2c41ea9a-9fb1-49dd-8d7b-b4bfa7db0f02.png)
+
+
+
 
 
 
